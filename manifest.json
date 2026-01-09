@@ -1,0 +1,11 @@
+{
+  "name": "chicken leg",
+  "short_name": "chick",
+  "start_url": "index.html",
+  "display": "standalone",
+  "icons": [{
+    "src": "image.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }]
+}
